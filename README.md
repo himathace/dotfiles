@@ -94,36 +94,3 @@ stow -D alacritty i3 nvim
 ```bash
 stow -R alacritty
 ```
-
-## 📝 Adding New Configurations
-
-To add a new application:
-
-1. Create a folder with the application name.
-2. Recreate its configuration directory structure inside that folder.
-3. Add your configuration files.
-4. Run `stow application-name`.
-
-Example:
-
-```text
-dotfiles/
-└── git/
-    └── .config/
-        └── git/
-            └── config
-```
-
-Then run:
-
-```bash
-stow git
-```
-
-## 💻 Requirements
-
-- Linux
-- Git
-- GNU Stow
-
----
