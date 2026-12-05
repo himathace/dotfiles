@@ -42,3 +42,6 @@ style = "Italic"
 # family = "MesloLGS Nerd Font Mono"
 family = "JetBrains Mono"
 style = "Regular"
+
+[window]
+opacity = 0.85
